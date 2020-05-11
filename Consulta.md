@@ -47,7 +47,7 @@ public class Ejecutor {
 
 **Salida**
 ```
-Hola mundo mi nombre es Mateo
+Hola mundo mi nombre es: Mateo
 ```
 En el caso de que hagamos mención al método toString y este no este declarado en la clase a la cual hace referencia nuestro objeto como resultado de salida tendremos :
 el nombre del paquete. nombre de la clase a la que hace referencia el objeto @ referencia en memoria que ocupa el objeto 
